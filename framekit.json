@@ -1,0 +1,13 @@
+{
+  "product": "framekit",
+  "version": "1.0",
+  "releasedAt": "2026-12-14",
+  "sizeKB": 2244,
+  "sha256": "9ba5b36facc5ef760aa787f38a2b0cd803d920dbb9d9bc1912bc88155aafee06",
+  "requiresRestartAE": false,
+  "kitoMessage": "New Frame Kit v1.0 is here! New features & improvements ready — click Update in the top bar.",
+  "changelog": [
+    "New features, performance upgrades, and stability fixes."
+  ],
+  "patchUrl": "https://raw.githubusercontent.com/omar07u/Frame-Kit-Updates/main/framekit-patch.zip"
+}
