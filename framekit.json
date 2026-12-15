@@ -1,9 +1,9 @@
 {
   "product": "framekit",
   "version": "1.0",
-  "releasedAt": "2026-12-14",
-  "sizeKB": 2244,
-  "sha256": "9ba5b36facc5ef760aa787f38a2b0cd803d920dbb9d9bc1912bc88155aafee06",
+  "releasedAt": "2026-12-15",
+  "sizeKB": 209,
+  "sha256": "2ff17ad6dbea2e1c2d8285b459e0c68d02a239971bcbbf607599b9955a071b91",
   "requiresRestartAE": false,
   "kitoMessage": "New Frame Kit v1.0 is here! New features & improvements ready — click Update in the top bar.",
   "changelog": [
