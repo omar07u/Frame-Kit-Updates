@@ -3,13 +3,13 @@
   "version": "1.0.1",
   "releasedAt": "2026-12-15",
   "sizeKB": 12,
-  "sha256": "b893db245220cf77e388a5d5a5bac2308a8123ca6dd30496de874345afc431fa",
+  "sha256": "5a4f6177a9b062b805d7ed4967edadc092e7ce261a6a25bcbde467e38524cc73",
   "requiresRestartHost": false,
   "requiresRestartAE": false,
   "kitoMessage": "Frame Kit v1.0.1 live test update is ready! Click Update in the top bar.",
   "changelog": [
     "Live auto-updater verification test (v1.0.0 -> v1.0.1).",
-    "Firewall-safe curl.exe + SHA-256 verification confirmed."
+    "Firewall-safe curl.exe + SHA-256 + disk version verification confirmed."
   ],
   "patchUrl": "https://raw.githubusercontent.com/omar07u/Frame-Kit-Updates/main/framekit-patch.zip"
 }
