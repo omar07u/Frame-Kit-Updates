@@ -1,15 +1,19 @@
 {
   "product": "framekit",
   "version": "1.0.3",
-  "build": "b124",
+  "build": "b149",
   "channel": "stable",
   "platform": "darwin",
+  "releasedAt": "2026-12-20",
   "patchUrl": "https://raw.githubusercontent.com/omar07u/Frame-Kit-Updates/main/framekit-mac-patch.zip",
-  "sizeKb": 1806,
-  "kitoMessage": "Frame Kit v1.0.3 hotfix is ready! Restores Orbit Home + full Mac & Windows stability.",
+  "sizeKB": 1849,
+  "sizeKb": 1849,
+  "sha256": "7ff51154bf28f725425d9348b06d0fa8b2196c17944be9e092294c16d6ee1c66",
+  "kitoMessage": "Frame Kit v1.0.3 (b149) is live! Includes Liquid Glass Studio Pro, fixed Speed Ramp Studio Pro, Arabic Text Stretch, Text on Path, Flash & Pixel Studios, Full-Bleed Wide Mode, and unified sliders.",
   "notes": [
-    "Restored 12-Tab Cinematic Orbit Home & top-bar controls (Orbit, Search, Shortcuts)",
-    "Full macOS + Windows unified compatibility across updater, license HWID, FFmpeg/Whisper & studios",
-    "Includes all 6 new Studios: Flash Studio, Pixel Studio, Text Stretch, Text on Path, Speed Ramp & Liquid Glass Studio Pro"
+    "6 Pro Studios Live: Liquid Glass Studio Pro (22 WebGL presets + Live Converter), Speed Ramp Studio Pro (8 velocity curves + Optical Flow, fixed Time Remap engine), Arabic Text Stretch Pro, Text on Path Studio Pro, Flash Studio Pro, and Pixel Studio Pro.",
+    "Full-Bleed Pro NLE Wide Mode across all workspaces & sub-tabs with 2-column Monitor + Inspector splits and native backtick (`) Maximize Frame support.",
+    "Unified VisionOS Dark Glass UI: matching Liquid Glass gradient sliders, dark glass Play/Pause scrubbers, clean Kinetic Dial controls, and zero scrollbar flicker.",
+    "100% Unified Windows & macOS codebase with zero blur/backdrop-filter overhead for smooth 60fps CEP performance."
   ]
 }
