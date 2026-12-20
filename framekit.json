@@ -1,19 +1,19 @@
 {
   "product": "framekit",
   "version": "1.0.3",
-  "build": "b149",
+  "build": "b151",
   "channel": "stable",
   "platform": "win32-legacy",
   "releasedAt": "2026-12-20",
   "patchUrl": "https://raw.githubusercontent.com/omar07u/Frame-Kit-Updates/main/framekit-win-patch.zip",
-  "sizeKB": 1849,
-  "sizeKb": 1849,
-  "sha256": "7ff51154bf28f725425d9348b06d0fa8b2196c17944be9e092294c16d6ee1c66",
-  "kitoMessage": "Frame Kit v1.0.3 (b149) is live! Includes Liquid Glass Studio Pro, fixed Speed Ramp Studio Pro, Arabic Text Stretch, Text on Path, Flash & Pixel Studios, Full-Bleed Wide Mode, and unified sliders.",
+  "sizeKB": 1854,
+  "sizeKb": 1854,
+  "sha256": "a9800c3469a2109f2ae3ec99e6a6a5e9e4b0643a2731943db4df5c9a93dcc2d1",
+  "kitoMessage": "Frame Kit v1.0.3 (b151) is live! Fixed Speed Ramp engine, Full-Bleed Wide Mode (FX Light, AI Sync, Liquid Glass Library), and Assets Zoom slider across 3D Carousel & Messages.",
   "notes": [
-    "6 Pro Studios Live: Liquid Glass Studio Pro (22 WebGL presets + Live Converter), Speed Ramp Studio Pro (8 velocity curves + Optical Flow, fixed Time Remap engine), Arabic Text Stretch Pro, Text on Path Studio Pro, Flash Studio Pro, and Pixel Studio Pro.",
-    "Full-Bleed Pro NLE Wide Mode across all workspaces & sub-tabs with 2-column Monitor + Inspector splits and native backtick (`) Maximize Frame support.",
-    "Unified VisionOS Dark Glass UI: matching Liquid Glass gradient sliders, dark glass Play/Pause scrubbers, clean Kinetic Dial controls, and zero scrollbar flicker.",
+    "6 Pro Studios Live: Liquid Glass Studio Pro (22 WebGL presets + Live Converter), Speed Ramp Studio Pro (fixed Time Remap engine + Optical Flow), Arabic Text Stretch Pro, Text on Path Studio Pro, Flash Studio Pro, and Pixel Studio Pro.",
+    "Full-Bleed Pro NLE Wide Mode fixed across FX Light (zero overlap), AI Sync (side-by-side Face & Head Track), and Liquid Glass Library (full-width 26-card grid), plus native backtick (`) Maximize Frame support.",
+    "Unified VisionOS Dark Glass UI: matching Liquid Glass gradient sliders, dark glass Play/Pause scrubbers, clean Kinetic Dial controls, and fixed Assets Zoom slider across 3D Carousel, Messages & all 9 categories.",
     "100% Unified Windows & macOS codebase with zero blur/backdrop-filter overhead for smooth 60fps CEP performance."
   ]
 }
