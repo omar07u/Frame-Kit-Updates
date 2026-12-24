@@ -1,19 +1,15 @@
 {
   "product": "framekit",
   "version": "1.0.4",
-  "build": "b217",
+  "build": 231,
   "channel": "stable",
   "platform": "win32-legacy",
   "releasedAt": "2026-12-24",
   "patchUrl": "https://raw.githubusercontent.com/omar07u/Frame-Kit-Updates/main/framekit-win-patch.zip",
-  "sizeKB": 2131,
-  "sizeKb": 2131,
-  "sha256": "88fa5961b4563d8d17884ccbd746000d4c3595f7abac9b120bb8eb6fb59c1bc9",
-  "kitoMessage": "Frame Kit v1.0.4 (b217) is live! Cinematic Map Route In/Out, Full 1080p HD Previews across every studio, Kito EN/AR language selector, and zero-glow unified Shift UI.",
-  "notes": [
-    "Map Route Studio Pro Overhaul: reference-matched cinematic zoom-in/out choreography across all 7 map styles, smooth 2-keyframe AE Speed Graphs, Wide-Mode 2-column studio layout, and new Cinematic Animation In & Out transitions (Zoom Blur, Unfold, Slide Up, Fade).",
-    "Full 1080p HD Live Previews: upgraded all 9 preview studios across Frame Kit (Map Route, Liquid Glass, Flash, Pop-Out, Pixel, Speed Ramp, Text Stretch, Text on Path, and TypeKit) to crisp 1920x1080 / 1080x1920 resolution.",
-    "Golden Reference VisionOS Dark-Glass UI: unified 4-stop blue Shift buttons & elastic glider pills with zero outer neon glow across all studios and Captions, plus native Edit Kit Shadow & Edit Kit Glow wiring in Motion > Styles.",
-    "Kito AI Assistant Language Selector (English default / Arabic dropdown) & 100% Unified Windows + macOS cross-platform codebase."
-  ]
+  "sizeKB": 2151,
+  "sizeKb": 2151,
+  "sha256": "86a4bb148fc081467ff0a129ce270cf1a5f5c723646f3d363c183cbf9300b42d",
+  "kitoMessage": "Frame Kit v1.0.4 (b224) is live! Fixed Pixel Studio directions, unified Pop-Out tabbed inspector, Cinematic Map Route In/Out, Active-Tab Auto-Play, and Universal Kito Loading Screen.",
+  "notes": "Frame Kit v1.0.4 (b231) \u2014 Restored Pixel Studio Duration pills (2s/3s/4s/5s/6s/8s) inside the Customize tab + added live FK Pixel Duration slider in After Effects.",
+  "size_bytes": 2183947
 }
