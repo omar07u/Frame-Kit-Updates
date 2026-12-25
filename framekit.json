@@ -1,15 +1,15 @@
 {
   "product": "framekit",
   "version": "1.0.4",
-  "build": 231,
+  "build": 240,
   "channel": "stable",
   "platform": "win32-legacy",
-  "releasedAt": "2026-12-24",
+  "releasedAt": "2026-12-25",
   "patchUrl": "https://raw.githubusercontent.com/omar07u/Frame-Kit-Updates/main/framekit-win-patch.zip",
-  "sizeKB": 2151,
-  "sizeKb": 2151,
-  "sha256": "86a4bb148fc081467ff0a129ce270cf1a5f5c723646f3d363c183cbf9300b42d",
-  "kitoMessage": "Frame Kit v1.0.4 (b224) is live! Fixed Pixel Studio directions, unified Pop-Out tabbed inspector, Cinematic Map Route In/Out, Active-Tab Auto-Play, and Universal Kito Loading Screen.",
-  "notes": "Frame Kit v1.0.4 (b231) \u2014 Restored Pixel Studio Duration pills (2s/3s/4s/5s/6s/8s) inside the Customize tab + added live FK Pixel Duration slider in After Effects.",
-  "size_bytes": 2183947
+  "sizeKB": 2159,
+  "sizeKb": 2159,
+  "sha256": "faf9e04993e9281586fbde7cb9049a82717d6823985f00cf906f5039034a2e76",
+  "kitoMessage": "Frame Kit v1.0.4 (b240) is live! One-Time Kito Optimization Pipeline, disk-cached Map Studio, and instant zero-lag startup & tab switching.",
+  "notes": "Frame Kit b240: Full-plugin startup optimization \u2014 upgraded Kito Warmup into a 6-stage One-Time Master Optimization Pipeline (TypeKit, TextKit, CaptionKit, lazy geo/icons/emoji data packs, Map Route 1600x900 base canvas + CEP Node disk cache, and Generators layout/style warm-up), persisted via localStorage (fk_device_warmed_b240) so subsequent opens skip the loading screen completely and launch straight into a zero-lag workspace; replaced all 6 remaining transition: all rules with explicit GPU-only transitions and bumped ?v=240 cache-busters.",
+  "size_bytes": 2210660
 }
