@@ -1,15 +1,15 @@
 {
   "product": "framekit",
-  "version": "1.0.4",
-  "build": 240,
+  "version": "1.0.5",
+  "build": 243,
   "channel": "stable",
   "platform": "win32",
   "releasedAt": "2026-12-25",
   "patchUrl": "https://raw.githubusercontent.com/omar07u/Frame-Kit-Updates/main/framekit-win-patch.zip",
-  "sizeKB": 2159,
-  "sizeKb": 2159,
-  "sha256": "faf9e04993e9281586fbde7cb9049a82717d6823985f00cf906f5039034a2e76",
-  "kitoMessage": "Frame Kit v1.0.4 (b240) is live! One-Time Kito Optimization Pipeline, disk-cached Map Studio, and instant zero-lag startup & tab switching.",
-  "notes": "Frame Kit b240: Full-plugin startup optimization \u2014 upgraded Kito Warmup into a 6-stage One-Time Master Optimization Pipeline (TypeKit, TextKit, CaptionKit, lazy geo/icons/emoji data packs, Map Route 1600x900 base canvas + CEP Node disk cache, and Generators layout/style warm-up), persisted via localStorage (fk_device_warmed_b240) so subsequent opens skip the loading screen completely and launch straight into a zero-lag workspace; replaced all 6 remaining transition: all rules with explicit GPU-only transitions and bumped ?v=240 cache-busters.",
-  "size_bytes": 2210660
+  "sizeKB": 2160,
+  "sizeKb": 2160,
+  "sha256": "741f90c0311d619fda86c1406ea635cb46d6ae4911f900cae8ee86d0c891fea0",
+  "kitoMessage": "Frame Kit v1.0.5 (b243) is live! Clean standard glass hover on the version pill, unified zero-glow Shift CTAs, locked zero-jump tab rails, and One-Time Kito startup optimization.",
+  "notes": "Frame Kit v1.0.5 (b243): Standard clean glass hover on topbar version/update pill (removed Shift gradient), unified zero-glow Blue-Cyan Shift CTAs across all generators & FFX, locked zero-jump tab rails across all workspaces, and One-Time Kito Optimization Pipeline with disk-cached Map Studio.",
+  "size_bytes": 2211397
 }
